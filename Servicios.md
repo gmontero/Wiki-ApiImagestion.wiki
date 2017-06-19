@@ -95,6 +95,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
                   "logUserName": "Juan Andres Macaya",
                   "productId": 2,
                   "productName": "Servicio de Prueba",
+                  "productCode": "S6577",
                   "especif": "area de administracion y centro costo produccion",
                   "idCta": 10,
                   "nameCta": "Gastos Generales",
@@ -133,6 +134,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
                   "logUserName": "D.Tapia Arias",
                   "productId": 2,
                   "productName": "Servicio de Prueba",
+                  "productCode": "56667yh",
                   "especif": "area de administracion y centro costo produccion",
                   "idCta": 10,
                   "nameCta": "Gastos Generales",
@@ -187,6 +189,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * **logUserName,** nombre del usuario que creó el servicio (String).
 * **productId,** identificador del servicio(producto) (Integer).
 * **productName,** nombre del servicio(producto) (String).
+* **productCode,** codigo interno del producto (String).
 * **especif,** especificación del servicio (String).
 * **idCta,** identificador de la cuenta contable (Integer).
 * **nameCta,** nombre de la cuenta contable (String).
@@ -293,6 +296,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
                   "logUserName": "Juan Andres Macaya",
                   "productId": 2,
                   "productName": "Servicio de Prueba",
+                  "productCode": "S555",
                   "especif": "area de administracion y centro costo produccion",
                   "idCta": 10,
                   "nameCta": "Gastos Generales",
@@ -331,6 +335,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
                   "logUserName": "Juan Andres Macaya",
                   "productId": 2,
                   "productName": "Servicio de Prueba",
+                  "productCode": "S4566",
                   "especif": "area de administracion y centro costo produccion",
                   "idCta": 10,
                   "nameCta": "Gastos Generales",
