@@ -87,6 +87,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "stateType": "Aprobados C/Orden",
         "productId": 2,
         "productName": "cemento melon",
+        "productCode": "asb5656",
         "quantity": 1,
         "dateReq": 1437436800,
         "ccostId": 2,
@@ -116,6 +117,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "dateReq": 1437436800,
         "ccostId": 2,
         "ccostName": "centro de costo 1",
+        "productCode": "asb56",
         "codCta": 10,
         "ctaName": "Gastos Generales",
         "uniId": 1,
@@ -151,7 +153,8 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * **stateId,** identificador del estado del requerimiento (Integer).
 * **stateType,** leyenda del estado del requerimiento (String).
 * **productId,** identificador del requerimiento(producto) (Integer).
-* **productName,** nombre del servic requerimiento(producto) (String).
+* **productName,** nombre del producto (String).
+* **productCode,** codigo interno del producto (String).
 * **quantity,** cantidad del requerimiento (Integer).
 * **dateReq,** fecha del requerimiento, se envía en formato GMT (Integer).
 * **ccostId,** identificador del centro de costo (Integer).
@@ -243,6 +246,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
          "stateType": "Aprobados C/Orden",
          "productId": 2,
          "productName": "cemento melon",
+         "productCode": "nhg677",
          "quantity": 1,
          "dateReq": 1475625600,
          "ccostId": 2,
@@ -268,6 +272,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
          "stateType": "Aprobados C/Orden",
          "prodtId": 2,
          "prodName": "cemento melon",
+         "prodCode": "56677i",
          "quantity": 1,
          "dateReq": 1475625600,
          "ccostId": 2,
