@@ -35,11 +35,12 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 
 * internalCode, Permite filtrar por el codigo interno del producto.
 * limit, (opcional)Permite limitar la consulta a un numero determinado de resultados.
+* offset, (opcional)Permite indicar desde donde comienza el límite de resultados.
 
 ####Ejemplos
 
 * GET /v1/products.json?internalCode=123
-* GET /v1/products.json?limit=50
+* GET /v1/products.json?limit=50&offset=50
 * GET /v1/product/1.json
 
 ####Respuesta
