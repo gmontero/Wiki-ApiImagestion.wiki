@@ -83,7 +83,7 @@ GET /v1/quotation.json
 # POST  una Cotización
 
 ```json
-GET /v1/quotation.json
+POST /v1/quotation.json
 ```
 
 Se debe enviar un Json con la siguiente estructura.
