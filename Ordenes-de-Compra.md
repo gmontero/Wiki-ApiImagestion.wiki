@@ -809,3 +809,174 @@ especificado por su identificador.
   }
 }
 ```
+
+# POST  una Orden de Compra
+
+```json
+POST /v1/order.json
+```
+
+Se debe enviar un Json con la siguiente estructura.
+
+```json
+{
+	"datePurchase": "1476403200",
+	"city": "pto.varas",
+	"typePay": "Contado",
+	"dateDelivery": "1476403200",
+	"applicantId": "10995",
+	"note": "",
+	"tax": "1",
+	"status": "0",
+	"priority": "normal",
+	"monthSpent": "8",
+	"yearSpent": "2017",
+	"billNUmber": "0",
+	"approvalDate": "",
+	"approvalUser": "",
+	"money": "Peso",
+	"rejectionDate": "",
+	"rejectionNote": "",
+	"exchangeRate": "1",
+	"specialTax": "0",
+	"discount": "0",
+	"consult": "",
+	"payMonth": "8",
+	"payYear": "2017",
+	"validity": "alta",
+	"generateOrder": "10995",
+	"provisionerId": "1",
+	"provisioner": {
+		"provCode": "22222222-2",
+		"provName": "sodimac",
+		"provActivity": "ferreteria",
+		"provAddress": "avda.circunvalacion 125",
+		"provCity": "puerto montt",
+		"provPhone": "5665365658",
+		"provContact": "juan perez",
+		"provEmail": "jp@sodi.cl"
+	},
+
+	"detOrder": [{
+			"specification": "medida entre 4 a 6 pulgadas con soporte de goma",
+			"productId": 1,
+			"price": 100,
+			"quantity": 15,
+			"accountId": 1,
+			"centerCostId": 3,
+			"unityId": 0,
+			"conceptId": 1,
+			"proyectId": 1,
+			"discount": 0
+		},
+		{
+			"specification": "para pernos de 4 pulgadas con golilla y membrana de retencion",
+			"productId": 5,
+			"price": 1000,
+			"quantity": 150,
+			"accountId": 2,
+			"centerCostId": 4,
+			"unityId": 0,
+			"conceptId": 1,
+			"proyectId": 2,
+			"discount": 0
+		},
+		{
+			"specification": "pintura latex al agua ojala con aislante antihongos incluido",
+			"productId": 9,
+			"price": 500,
+			"quantity": 1,
+			"accountId": 3,
+			"centerCostId": 5,
+			"unityId": 0,
+			"conceptId": 1,
+			"proyectId": 3,
+			"discount": 0
+		}
+	]
+}
+```
+
+* **datePurchase,** fecha de la orden de compra, se envía en formato GMT (Integer).         
+* **city,** nombre de la ciudad emisión (String).
+* **typePay,** nombre de la forma de pago (String).
+* **dateDelivery,** fecha entrega de la orden de compra, se envía en formato GMT (Integer).
+* **applicantId,** identificador del usuario que solicita la orden de compra (Integer).
+* **note,** nota al pie de la orden de compra (String).  
+* **tax,** identificador del tipo impuesto que lleva la orden de compra (Integer).
+* **status,** codigo del estado de la orden de compra(0=no aprobada, 1=aprobada, etc.) (Integer).
+* **priority,** prioridad de la orden de compra(normal/urgencia) (String).
+* **monthSpent,** mes del gasto de la orden de compra (Integer).
+* **yearSpent,** año del gasto de la orden de compra(Integer).
+* **billNUmber,** numero de la factura(0 para nada) (Integer).
+* **approvalDate,** fecha aprobación de la orden de compra, se envía en formato GMT (Integer).
+* **approvalUser,** identificador del usuario que aprueba la orden de compra (Integer).
+* **money,** nombre de la moneda de la orden de compra(Peso/Dólar/UF,etc) (String).
+* **rejectionDate,** fecha de rechazo de la orden de compra, se envía en formato GMT (Integer).
+* **rejectionNote,** nota de rechazo de la orden de compra (String).
+* **exchangeRate,** valor del tipo cambio de la orden de compra(1 para peso, valor de la uf o dolar) (Integer).
+* **specialTax,** valor del impuesto especial de la orden de compra (0 para nada) (Integer).
+* **discount,** valor del descuento global de la orden de compra (0 para nada) (Integer).
+* **consult,** observación cuando la orden de compra se encuentra en estado en consulta (String).
+* **payMonth,** mes del pago de la orden de compra (Integer).
+* **payYear,** año del pago de la orden de compra (Integer).
+* **validity,** nombre vigencia de la orden de compra(alta/baja/media) (String).
+* **generateOrder,** identificador del usuario que genera la orden de compra (Integer).
+* **provisionerId,** identificador del proveedor de la orden de compra (Integer).
+* **provCode,** rut del proveedor(solo con guion) (String).
+* **provName,** nombre del proveedor (String).
+* **provActivity,** giro del proveedor (String).
+* **provAddress,** dirección del proveedor (String).
+* **provCity,** ciudad del proveedor (String).
+* **provPhone,** fono contacto proveedor (String).
+* **provContact,** nombre del contacto proveedor (String).
+* **provEmail,** email del contacto proveedor (String).
+* **specification,** especificación del detalle de la orden de compra (String).
+* **productId,** identificador del producto del detalle de la orden de compra (Integer).
+* **price,** valor del precio del producto del detalle de la orden de compra (String).
+* **quantity,** valor de la cantidad del producto del detalle de la orden de compra (String).
+* **accountId,** identificador de la cuenta contable del detalle de la orden de compra (String).
+* **centerCostId,** identificador del centro de costo del detalle de la orden de compra (String).
+* **unityId,** identificador de la unidad de medida del detalle de la orden de compra (String).
+* **conceptId,** identificador del concepto imputación del detalle de la orden de compra (String).
+* **proyectId,** identificador del proyecto del detalle de la orden de compra (String).
+* **discount,** valor del descuento del producto del detalle de la orden de compra(0=nada) (String).
+
+
+####Respuesta
+
+```json
+{
+  "code": 200,
+  "data": {
+    "href": "http://api.imagestion.cl/v1/order/37.json",
+    "id": 37,
+    "dateCreate": 1476403200,
+    "city": "pto.varas",
+    "dateDelivery": 1476403200,
+    "payForm": "Contado",
+    "applicantId": "10995",
+    "applicantName": "Carlos Pinto",
+    "note": "",
+    "typeTax": "IVA",
+    "status": 0,
+    "statusName": "No Aprobada",
+    "priority": "normal",
+    "monthSpending": 8,
+    "yearSpending": 2017,
+    "money": "Peso",
+    "exangeRate": "1.0",
+    "typeOrder": "Directa",
+    "noteRchz": "",
+    "specialTax": "0.0",
+    "provId": 52,
+    "provHref": "http://api.imagestion.cl/v1/provider/52.json",
+    "payMonth": 8,
+    "userGenOrder": "C.Pinto",
+    "printOc": {},
+    "ocDetail": {
+      "href": "http://api.imagestion.cl/v1/order/37/oc_detail.json"
+    }
+  }
+}
+```
