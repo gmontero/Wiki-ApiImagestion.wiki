@@ -80,7 +80,7 @@ GET /v1/quotation.json
 }
 ```
 
-# POST  una Cotización
+# POST  una Cotización por Id del producto
 
 ```json
 POST /v1/quotation.json
@@ -114,6 +114,85 @@ Se debe enviar un Json con la siguiente estructura.
 ```
 
 * **productId,** identificador del producto (Integer).         
+* **metringId,** identificador de la unidad de medida (Integer).
+* **price,** valor del precio de la cotización (Integer).
+* **dicount,** valor del descuento 0.0 por defecto (Integer).  
+* **money,** nombre de la moneda (String).
+* **exchangeRate,** tipo de cambio de la moneda 1 para moneda Peso chileno (String).  
+* **quotationDate,** fecha de la cotización, se envía en formato GMT (Integer).
+* **expirationDate,** fecha de expiración de la cotización, se envía en formato GMT (Integer).
+* **provisionerId,** identificador único del proveedor (String).
+* **provCode,** rut(rol único tributario) del proveedor (String).
+* **provName,** nombre del proveedor(String).
+* **provActivity,** giro del proveedor (String).
+* **provAddress,** dirección del proveedor (String).
+* **provCity,** ciudad del proveedor (String).
+* **provPhone,** fono del proveedor (String).
+* **provContact,** contacto del proveedor (String).
+* **provEmail,** email del proveedor (String).
+
+
+####Respuesta
+
+```json
+{
+ "code": 200,
+  "data": {
+    "href": "http://api.imagestion.cl/v1/quotation/40.json",
+    "id": 40,
+    "provId": 1,
+    "provName": "Inersiones DTA SA",
+    "prodId": 1,
+    "prodName": "Producto de Prueba",
+    "dateQuoted": 1475625600,
+    "priceQuoted": "1200.0",
+    "unitId": 1,
+    "unitQuoted": "Unidad",
+    "moneyQuoted": "peso",
+    "exangerateQuoted": "1.0",
+    "datevalidQuote": 1475625600,
+    "discountQuote": "0.0",
+    "exangeRateQuoted": "1.0",
+    "datevalidQuoted": 1475625600,
+    "discountQuoted": "0.0"
+  }
+}
+```
+
+# POST  una Cotización por SKU del producto
+
+```json
+POST /v1/quotation.json
+```
+
+Se debe enviar un Json con la siguiente estructura.
+
+```json
+{
+  "sku": "AB78DMKC5",
+  "metringId": "1",
+  "price": "1200",
+  "discount": "0",
+  "money" : "peso",
+  "exchangeRate": "1",
+  "quotationDate": 1475625600,
+  "expirationDate": 1475625600,
+  "provisionerId": "1",
+  "provisioner" : 
+                {                     
+                  "provCode" : "15329172-1",
+                  "provName" : "sodimac",
+                  "provActivity" : "ferreteria",
+                  "provAddress" : "avda.circunvalacion 125",
+                  "provCity" : "puerto montt",
+                  "provPhone" : "5665365658",
+                  "provContact" : "juan perez",
+                  "provEmail" : "jp@sodi.cl"
+                }
+}
+```
+
+* **sku,** texto del sku del producto (String).         
 * **metringId,** identificador de la unidad de medida (Integer).
 * **price,** valor del precio de la cotización (Integer).
 * **dicount,** valor del descuento 0.0 por defecto (Integer).  
