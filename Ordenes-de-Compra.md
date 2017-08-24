@@ -640,7 +640,7 @@ especificado por su identificador.
         "concName": "Sin Concepto",
         "ccostName": "Centro Costo General",
         "typeProd": "Producto",
-        "reqId": 1,
+        "reqId": "http://api.imagestion.cl/v1/requirement/15/req_detail.json",
         "detFactId": 1
       }
     ],
