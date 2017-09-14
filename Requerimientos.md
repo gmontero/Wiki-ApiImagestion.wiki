@@ -1,6 +1,6 @@
 # Estructura JSON
 
-Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente estructura:
 
 ```json
  {
