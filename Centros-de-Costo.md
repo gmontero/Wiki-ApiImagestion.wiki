@@ -6,7 +6,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/costcenter/8.json",
+    "href": "https://api.imagestion.cl/v1/costcenter/8.json",
     "id": 8,
     "ccName": "MESA DE CENTRO",
     "ccArea": "Area General",
@@ -44,13 +44,13 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/costcenter.json",
+    "href": "https://api.imagestion.cl/v1/costcenter.json",
     "count": 14,
     "limit": 25,
     "offset": 0,
     "costcenters": [
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/1.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/1.json",
         "id": 1,
         "ccName": "Centro Costo General",
         "ccArea": "Area General",
@@ -58,7 +58,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "1234"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/2.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/2.json",
         "id": 2,
         "ccName": "centro de costo 1",
         "ccArea": "Area General",
@@ -66,7 +66,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "321"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/3.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/3.json",
         "id": 3,
         "ccName": "Centro de Costo 2",
         "ccArea": "Area General",
@@ -74,7 +74,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "-"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/4.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/4.json",
         "id": 4,
         "ccName": "7956 LICEO HOLANDA",
         "ccArea": "Area General",
@@ -82,7 +82,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "2152155"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/5.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/5.json",
         "id": 5,
         "ccName": "12345",
         "ccArea": "Area General",
@@ -90,7 +90,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "9"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/6.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/6.json",
         "id": 6,
         "ccName": "-!\"#%&&%(&/(&/)((=()",
         "ccArea": "Area General",
@@ -98,7 +98,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "123123123dsfsdf"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/7.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/7.json",
         "id": 7,
         "ccName": "CENTRO DEL UNIVERSO",
         "ccArea": "Area General",
@@ -106,7 +106,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "8"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/8.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/8.json",
         "id": 8,
         "ccName": "MESA DE CENTRO",
         "ccArea": "Area General",
@@ -114,7 +114,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "552288"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/10.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/10.json",
         "id": 10,
         "ccName": "LOCAL-MALL DEL CENT",
         "ccArea": "Area General",
@@ -122,7 +122,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "0544"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/11.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/11.json",
         "id": 11,
         "ccName": "MULT-GRANDES TIE",
         "ccArea": "Area General",
@@ -130,7 +130,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "0100"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/12.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/12.json",
         "id": 12,
         "ccName": "MULT-CO",
         "ccArea": "Area General",
@@ -138,7 +138,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "0105"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/13.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/13.json",
         "id": 13,
         "ccName": "CAMIÓN",
         "ccArea": "Area General",
@@ -146,7 +146,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "0058"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/14.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/14.json",
         "id": 14,
         "ccName": "ÑUÑOA",
         "ccArea": "Area General",
@@ -154,7 +154,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
         "ccCodAccountant": "0545"
       },
       {
-        "href": "http://api.imagestion.cl/v1/costcenter/15.json",
+        "href": "https://api.imagestion.cl/v1/costcenter/15.json",
         "id": 15,
         "ccName": "CAMIÓN DAÑADO",
         "ccArea": "Area General",
@@ -195,7 +195,7 @@ GET /v1/costcenter/1.json
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/costcenter/8.json",
+    "href": "https://api.imagestion.cl/v1/costcenter/8.json",
     "id": 8,
     "ccName": "MESA DE CENTRO",
     "ccArea": "Area General",
