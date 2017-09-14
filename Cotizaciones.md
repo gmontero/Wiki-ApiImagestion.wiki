@@ -1,6 +1,6 @@
 # Estructura JSON
 
-Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente estructura:
 
 ```json
 {
@@ -138,7 +138,7 @@ Se debe enviar un Json con la siguiente estructura.
 {
  "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/quotation/40.json",
+    "href": "https://api.imagestion.cl/v1/quotation/40.json",
     "id": 40,
     "provId": 1,
     "provName": "Inersiones DTA SA",
@@ -217,7 +217,7 @@ Se debe enviar un Json con la siguiente estructura.
 {
  "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/quotation/40.json",
+    "href": "https://api.imagestion.cl/v1/quotation/40.json",
     "id": 40,
     "provId": 1,
     "provName": "Inersiones DTA SA",
