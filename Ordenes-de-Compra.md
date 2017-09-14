@@ -133,6 +133,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
          "orderId": 1,   
          "prodId":  3,           
          "prodName": "Coca Cola 1lt",
+         "prodCode": "85452545htyd",
          "quantity": "10.0",
          "uniName": "Unidad",
          "price": "650.0",
@@ -152,6 +153,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
          "orderId": 1,   
          "prodId":  3,           
          "prodName": "Coca Cola 1lt",
+         "prodCode": "85452545htyd",
          "quantity": "10.0",
          "uniName": "Unidad",
          "price": "650.0",
@@ -200,6 +202,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 * **orderId,** identificador de la orden de compra (Integer).
 * **prodId,** identificador del producto del detalle de la orden de compra  (Integer).
 * **prodName,** nombre del producto del detalle de la orden de compra (String).
+* **prodCode,** SKU del producto del detalle de la orden de compra (String).
 * **quantity,** cantidad del producto del detalle de la orden de compra (String).
 * **uniName,** texto en palabras de la unidad de medida del producto del detalle de la orden de compra (String).
 * **price,** precio del producto del detalle de la orden de compra (String).
@@ -321,6 +324,7 @@ especificado por su identificador.
          "orderId": 1,   
          "prodId":  3,           
          "prodName": "Coca Cola 1lt",
+         "prodCode": "85452545htyd",
          "quantity": "10.0",
          "uniName": "Unidad",
          "price": "650.0",
@@ -340,6 +344,7 @@ especificado por su identificador.
          "orderId": 1,   
          "prodId":  3,           
          "prodName": "Coca Cola 1lt",
+         "prodCode": "85452545htyd",
          "quantity": "10.0",
          "uniName": "Unidad",
          "price": "650.0",
@@ -628,6 +633,7 @@ especificado por su identificador.
         "orderId": 5,
         "prodtId": 1,
         "prodName": "Producto de Prueba",
+        "prodCode": "85452545htyd",
         "quantity": "10.0",
         "uniName": "Unidad",
         "price": "990.0",
@@ -792,6 +798,7 @@ especificado por su identificador.
         "orderId": 2,
         "prodtId": 1,
         "prodName": "Producto de Prueba",
+        "prodCode": "85452545htyd",
         "quantity": "1.0",
         "uniName": "Unidad",
         "price": "100000.0",
