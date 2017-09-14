@@ -6,7 +6,7 @@ Es importante notar que este token es único para cada empresa/usuario.
 
 # Enviar un Request
 
-Las peticiones son HTTP REST por lo que se debe especificar el método que se va a utilizar, junto al método se debe enviar en la cabecera de la petición el token de acceso que permite la autentificación en la API.
+Las peticiones son HTTPS REST por lo que se debe especificar el método que se va a utilizar, junto al método se debe enviar en la cabecera de la petición el token de acceso que permite la autentificación en la API.
 
 GET, para obtener información de un recurso.
 POST, para crear un recurso.
