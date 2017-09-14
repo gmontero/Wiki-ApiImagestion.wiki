@@ -1,6 +1,6 @@
 # Estructura JSON
 
-Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente estructura:
 
 ```json
 {
@@ -384,7 +384,7 @@ especificado por su identificador.
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/order/5.json",
+    "href": "https://api.imagestion.cl/v1/order/5.json",
     "id": 5,
     "dateCreate": 1474416000,
     "city": "Santiago",
@@ -402,14 +402,14 @@ especificado por su identificador.
     "exangeRate": "1.0",
     "typeOrder": "Requerimiento",
     "specialTax": "0.0",
-    "provId": "http://api.imagestion.cl/v1/provider/4.json",
+    "provId": "https://api.imagestion.cl/v1/provider/4.json",
     "payMonth": 9,
     "dateApr": 1474468781,
-    "printOc": "http://api.imagestion.cl/v1/printOc/5.json",
+    "printOc": "https://api.imagestion.cl/v1/printOc/5.json",
     "keyOc": "cbb9b6f576",
     "userGenOrder": "C.Pinto",
     "ocDetail": {
-      "href": "http://api.imagestion.cl/v1/order/5/oc_detail.json"
+      "href": "https://api.imagestion.cl/v1/order/5/oc_detail.json"
     },
     "ocProvee": [
       {
@@ -426,14 +426,14 @@ especificado por su identificador.
         "proveeEmail": "a@a.cl",
         "proveeCritic": "No",
         "proveeNote": " tytrytr",
-        "proveeTpay": "http://api.imagestion.cl/v1/typepay/1.json"
+        "proveeTpay": "https://api.imagestion.cl/v1/typepay/1.json"
       }
     ],
     "ocProdId": {
-      "href": "http://api.imagestion.cl/v1/order/5/oc_detail_prod.json"
+      "href": "https://api.imagestion.cl/v1/order/5/oc_detail_prod.json"
     },
     "ocCycle": {
-      "href": "http://api.imagestion.cl/v1/order/5/oc_detail_cycle.json"
+      "href": "https://api.imagestion.cl/v1/order/5/oc_detail_cycle.json"
     }
   }
 }
@@ -462,7 +462,7 @@ especificado por su identificador.
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/order/5.json",
+    "href": "https://api.imagestion.cl/v1/order/5.json",
     "id": 5,
     "dateCreate": 1474416000,
     "city": "Santiago",
@@ -480,20 +480,20 @@ especificado por su identificador.
     "exangeRate": "1.0",
     "typeOrder": "Requerimiento",
     "specialTax": "0.0",
-    "provId": "http://api.imagestion.cl/v1/provider/4.json",
+    "provId": "https://api.imagestion.cl/v1/provider/4.json",
     "payMonth": 9,
     "dateApr": 1474468781,
-    "printOc": "http://api.imagestion.cl/v1/printOc/5.json",
+    "printOc": "https://api.imagestion.cl/v1/printOc/5.json",
     "keyOc": "cbb9b6f576",
     "userGenOrder": "C.Pinto",
     "ocDetail": {
-      "href": "http://api.imagestion.cl/v1/order/5/oc_detail.json"
+      "href": "https://api.imagestion.cl/v1/order/5/oc_detail.json"
     },
     "ocProvee": {
-      "href": "http://api.imagestion.cl/v1/provider/4.json"
+      "href": "https://api.imagestion.cl/v1/provider/4.json"
     },
     "ocProdId": {
-      "href": "http://api.imagestion.cl/v1/order/5/oc_detail_prod.json"
+      "href": "https://api.imagestion.cl/v1/order/5/oc_detail_prod.json"
     },
     "ocCycle": [
       {
@@ -532,7 +532,7 @@ especificado por su identificador.
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/order/5.json",
+    "href": "https://api.imagestion.cl/v1/order/5.json",
     "id": 5,
     "dateCreate": 1474416000,
     "city": "Santiago",
@@ -550,17 +550,17 @@ especificado por su identificador.
     "exangeRate": "1.0",
     "typeOrder": "Requerimiento",
     "specialTax": "0.0",
-    "provId": "http://api.imagestion.cl/v1/provider/4.json",
+    "provId": "https://api.imagestion.cl/v1/provider/4.json",
     "payMonth": 9,
     "dateApr": 1474468781,
-    "printOc": "http://api.imagestion.cl/v1/printOc/5.json",
+    "printOc": "https://api.imagestion.cl/v1/printOc/5.json",
     "keyOc": "cbb9b6f576",
     "userGenOrder": "C.Pinto",
     "ocDetail": {
-      "href": "http://api.imagestion.cl/v1/order/5/oc_detail.json"
+      "href": "https://api.imagestion.cl/v1/order/5/oc_detail.json"
     },
     "ocProvee": {
-      "href": "http://api.imagestion.cl/v1/provider/4.json"
+      "href": "https://api.imagestion.cl/v1/provider/4.json"
     },
     "ocProdId": [
       {
@@ -574,7 +574,7 @@ especificado por su identificador.
       }
     ],
     "ocCycle": {
-      "href": "http://api.imagestion.cl/v1/order/5/oc_detail_cycle.json"
+      "href": "https://api.imagestion.cl/v1/order/5/oc_detail_cycle.json"
     }
   }
 }
@@ -602,7 +602,7 @@ especificado por su identificador.
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/order/5.json",
+    "href": "https://api.imagestion.cl/v1/order/5.json",
     "id": 5,
     "dateCreate": 1474416000,
     "city": "Santiago",
@@ -620,15 +620,15 @@ especificado por su identificador.
     "exangeRate": "1.0",
     "typeOrder": "Requerimiento",
     "specialTax": "0.0",
-    "provId": "http://api.imagestion.cl/v1/provider/4.json",
+    "provId": "https://api.imagestion.cl/v1/provider/4.json",
     "payMonth": 9,
     "dateApr": 1474468781,
-    "printOc": "http://api.imagestion.cl/v1/printOc/5.json",
+    "printOc": "https://api.imagestion.cl/v1/printOc/5.json",
     "keyOc": "cbb9b6f576",
     "userGenOrder": "C.Pinto",
     "ocDetail": [
       {
-        "href": "http://api.imagestion.cl/v1/order/5/oc_detail.json",
+        "href": "https://api.imagestion.cl/v1/order/5/oc_detail.json",
         "id": 5,
         "orderId": 5,
         "prodtId": 1,
@@ -646,18 +646,18 @@ especificado por su identificador.
         "concName": "Sin Concepto",
         "ccostName": "Centro Costo General",
         "typeProd": "Producto",
-        "reqId": "http://api.imagestion.cl/v1/requirement/15/req_detail.json",
+        "reqId": "https://api.imagestion.cl/v1/requirement/15/req_detail.json",
         "detFactId": 1
       }
     ],
     "ocProvee": {
-      "href": "http://api.imagestion.cl/v1/provider/4.json"
+      "href": "https://api.imagestion.cl/v1/provider/4.json"
     },
     "ocProdId": {
-      "href": "http://api.imagestion.cl/v1/order/5/oc_detail_prod.json"
+      "href": "https://api.imagestion.cl/v1/order/5/oc_detail_prod.json"
     },
     "ocCycle": {
-      "href": "http://api.imagestion.cl/v1/order/5/oc_detail_cycle.json"
+      "href": "https://api.imagestion.cl/v1/order/5/oc_detail_cycle.json"
     }
   }
 }
@@ -768,7 +768,7 @@ especificado por su identificador.
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/order/2.json",
+    "href": "https://api.imagestion.cl/v1/order/2.json",
     "id": 2,
     "dateCreate": 1471392000,
     "city": "Santiago",
@@ -787,13 +787,13 @@ especificado por su identificador.
     "exangeRate": "1.0",
     "typeOrder": "Directa",
     "specialTax": "0.0",
-    "provId": "http://api.imagestion.cl/v1/provider/1.json",
+    "provId": "https://api.imagestion.cl/v1/provider/1.json",
     "payMonth": 8,
     "keyOc": "45d092d283",
     "userGenOrder": "C.Pinto",
     "ocDetail": [
       {
-        "href": "http://api.imagestion.cl/v1/order/2/oc_detail.json",
+        "href": "https://api.imagestion.cl/v1/order/2/oc_detail.json",
         "id": 2,
         "orderId": 2,
         "prodtId": 1,
@@ -956,7 +956,7 @@ Se debe enviar un Json con la siguiente estructura.
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/order/37.json",
+    "href": "https://api.imagestion.cl/v1/order/37.json",
     "id": 37,
     "dateCreate": 1476403200,
     "city": "pto.varas",
@@ -977,12 +977,12 @@ Se debe enviar un Json con la siguiente estructura.
     "noteRchz": "",
     "specialTax": "0.0",
     "provId": 52,
-    "provHref": "http://api.imagestion.cl/v1/provider/52.json",
+    "provHref": "https://api.imagestion.cl/v1/provider/52.json",
     "payMonth": 8,
     "userGenOrder": "C.Pinto",
     "printOc": {},
     "ocDetail": {
-      "href": "http://api.imagestion.cl/v1/order/37/oc_detail.json"
+      "href": "https://api.imagestion.cl/v1/order/37/oc_detail.json"
     }
   }
 }
