@@ -1,6 +1,6 @@
 # Estructura JSON
 
-Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente estructura:
 
  ```json
 {
@@ -122,7 +122,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
                   "tagServ": "articlos de ingeniieria"
     },
         {
-                 "href": "https://api.imagestion.cl/v1/service/1/serv_detail.json",
+         "href": "https://api.imagestion.cl/v1/service/1/serv_detail.json",
          "servId": 1,         
          "dateServ": 1437436800,
          "monthServ": 10,
