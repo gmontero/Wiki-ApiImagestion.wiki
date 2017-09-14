@@ -1,12 +1,12 @@
 # Estructura JSON
 
-Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente estructura:
 
 ```json
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/product/1.json",
+    "href": "https://api.imagestion.cl/v1/product/1.json",
     "id": 1,
     "nameProduct": "Producto de Prueba",
     "typeProduct": "Producto",
@@ -49,13 +49,13 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/products.json",
+    "href": "https://api.imagestion.cl/v1/products.json",
     "count": 9,
     "limit": 5,
     "offset": 0,
     "products": [
       {
-        "href": "http://api.imagestion.cl/v1/product/1.json",
+        "href": "https://api.imagestion.cl/v1/product/1.json",
         "id": 1,
         "nameProduct": "Producto de Prueba",
         "typeProduct": "Producto",
@@ -66,7 +66,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "accountcodeProduct": 1
       },
       {
-        "href": "http://api.imagestion.cl/v1/product/2.json",
+        "href": "https://api.imagestion.cl/v1/product/2.json",
         "id": 2,
         "nameProduct": "Servicio de Prueba",
         "typeProduct": "Servicio",
@@ -77,7 +77,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "accountcodeProduct": 10
       },
       {
-        "href": "http://api.imagestion.cl/v1/product/3.json",
+        "href": "https://api.imagestion.cl/v1/product/3.json",
         "id": 3,
         "nameProduct": "Coca Cola 1lt",
         "typeProduct": "Producto",
@@ -88,7 +88,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "accountcodeProduct": 4
       },
       {
-        "href": "http://api.imagestion.cl/v1/product/4.json",
+        "href": "https://api.imagestion.cl/v1/product/4.json",
         "id": 4,
         "nameProduct": "Coca Cola 2 Lt",
         "typeProduct": "Producto",
@@ -99,7 +99,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "accountcodeProduct": 0
       },
       {
-        "href": "http://api.imagestion.cl/v1/product/5.json",
+        "href": "https://api.imagestion.cl/v1/product/5.json",
         "id": 5,
         "nameProduct": "Coca Cola 3LT",
         "typeProduct": "Producto",
