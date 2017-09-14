@@ -1,6 +1,6 @@
 # Estructura JSON
 
-Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente estructura:
+Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente estructura:
 
 ```json
 {
@@ -18,7 +18,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
     "proveeEmail": "VMUNOZ@SEGURINTEL.CL",
     "proveeCritic": "No",
     "proveeNote": " ",
-    "proveeTpay": "http://api.imagestion.cl/v1/typepay/0.json"
+    "proveeTpay": "https://api.imagestion.cl/v1/typepay/0.json"
   }
 }
 ```
@@ -60,7 +60,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
 {
   "code": 200,
   "data": {
-    "href": "http://api.imagestion.cl/v1/providers.json",
+    "href": "https://api.imagestion.cl/v1/providers.json",
     "count": 5,
     "limit": 25,
     "offset": 0,
@@ -79,7 +79,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "proveeEmail": "rafaelretamal2@hotmail.com",
         "proveeCritic": "No",
         "proveeNote": "PAGO VALE VISTA",
-        "proveeTpay": "http://api.imagestion.cl/v1/typepay/0.json"
+        "proveeTpay": "https://api.imagestion.cl/v1/typepay/0.json"
       },
       {
         "id": 5,
@@ -95,7 +95,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "proveeEmail": "javier.godoy@todolockers.cl",
         "proveeCritic": "No",
         "proveeNote": " ",
-        "proveeTpay": "http://api.imagestion.cl/v1/typepay/0.json"
+        "proveeTpay": "https://api.imagestion.cl/v1/typepay/0.json"
       },
       {
         "id": 6,
@@ -111,7 +111,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "proveeEmail": "proveedor2@proveedoresdechile.cl",
         "proveeCritic": "Si",
         "proveeNote": "Proveedor de prueba 2 critico",
-        "proveeTpay": "http://api.imagestion.cl/v1/typepay/10.json"
+        "proveeTpay": "https://api.imagestion.cl/v1/typepay/10.json"
       },
       {
         "id": 7,
@@ -127,7 +127,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "proveeEmail": "juan@aguilaelectricidad.cl",
         "proveeCritic": "No",
         "proveeNote": " ",
-        "proveeTpay": "http://api.imagestion.cl/v1/typepay/0.json"
+        "proveeTpay": "https://api.imagestion.cl/v1/typepay/0.json"
       },
       {
         "id": 8,
@@ -142,7 +142,7 @@ Al realizar una petición HTTP, el servicio retornara un JSON con la siguiente e
         "proveeEmail": "VMUNOZ@SEGURINTEL.CL",
         "proveeCritic": "No",
         "proveeNote": " ",
-        "proveeTpay": "http://api.imagestion.cl/v1/typepay/0.json"
+        "proveeTpay": "https://api.imagestion.cl/v1/typepay/0.json"
       }
     ]
   }
