@@ -52,7 +52,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
 * GET /v1/requirements.json?ccostId=2
 * GET /v1/requirements.json?solId=9
 * GET /v1/requirements.json?date=1475625600
-* GET /v1/requirements.json?status=No Aprobados S/Precio
+* GET /v1/requirements.json?state=No Aprobados S/Precio
 * GET /v1/requirements.json?contableId=321
 * GET /v1/requirements/1.json
 * GET /v1/requirements.json?createmonthrange[1,10,2016]
