@@ -44,7 +44,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
 * **applicantId,** identificador del usuario que solicita la orden de compra (Integer).
 * **applicantName,** nombre del usuario que solicita la orden de compra (String).
 * **note,** nota al pie de la orden de compra (String).
-* **status,** número estado de la orden de compra (String).
+* **status,** estado de la orden de compra (String).
 * **statusName,** texto en palabras del estado de la orden de compra (String).
 * **priority,** nivel de prioridad para aprobación de la orden de compra (String).
 * **monthSpending,** mes del gasto (Integer).
@@ -184,7 +184,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
 * **applicantName,** nombre usuario que solicita  la orden de compra (String)
 * **note,** nota final de la orden de compra (String)
 * **typeTax,** tipo impuesto de la orden de compra (String)
-* **status,** estado numero la orden de compra (Integer)
+* **status,** estado de la orden de compra (String)
 * **estadoNombre,** texto en palabras del estado de la orden de compra (String)
 * **priority,** prioridad emisión de la orden de compra (String).
 * **monthSpending,** mes del pago la orden de compra (Integer)
