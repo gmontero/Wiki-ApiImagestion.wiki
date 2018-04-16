@@ -69,7 +69,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
 * ccostId, Permite filtrar por id del centro de costo.
 * solId, Permite filtrar por id del usuario solicitante servicio.
 * datePurchase, Permite filtrar por fecha servicio.
-* status, Permite filtrar por estado(en palabras) del servicio.
+* state, Permite filtrar por estado(en palabras) del servicio.
 * numero, numero del id del requerimiento.
 * range, rango de mes y año gasto.
 * proveeRut, rut proveedor.
@@ -80,9 +80,9 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
 * GET /v1/orders.json?ccostId=2
 * GET /v1/orders.json?solId=9
 * GET /v1/orders.json?datePurchase=1467590400
-* GET /v1/orders.json?status=Recepcionada
+* GET /v1/orders.json?state=Recepcionada
 * GET /v1/order/1.json
-* GET /v1/orders.json?createmonthrange[1,10,2016]
+* GET /v1/orders.json?range[1,10,2016]
 * GET /v1/orders.json?proveeRut=15329172-1
 * GET /v1/orders.json?ccostId=2&expand=[ocDetail]
 * GET /v1/order/5.json?expand=[ocProveeId]
