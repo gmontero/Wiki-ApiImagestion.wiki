@@ -98,7 +98,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
   "data": {
     "href": "https://api.imagestion.cl/v1/orders.json",
     "count": 2,
-    "limit": 25,
+    "limit": 50,
     "offset": 0,      
     "orders": [
     {
@@ -289,7 +289,7 @@ especificado por su identificador.
   "data": {
     "href": "https://api.imagestion.cl/v1/orders.json",
     "count": 2,
-    "limit": 25,
+    "limit": 50,
     "offset": 0,      
     "orders": [
     {
