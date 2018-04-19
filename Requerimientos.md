@@ -68,7 +68,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
   {
     "href": "https://api.imagestion.cl/v1/requirements.json",
     "count": 2,
-    "limit": 25,
+    "limit": 50,
     "offset": 0,      
     "requirements":[
     {
@@ -227,7 +227,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
   "data": {
     "href": "https://api.imagestion.cl/v1/requirements.json",
     "count": 2,
-    "limit": 25,
+    "limit": 50,
     "offset": 0,      
     "requirements": [
     {
