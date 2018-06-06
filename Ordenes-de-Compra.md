@@ -68,7 +68,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
 
 * ccostId, Permite filtrar por id del centro de costo.
 * solId, Permite filtrar por id del usuario solicitante servicio.
-* datePurchase, Permite filtrar por fecha servicio.
+* datePurchase, Permite filtrar por fecha orden de compra.
 * state, Permite filtrar por estado(en palabras) del servicio.
 * numero, numero del id del requerimiento.
 * range, rango de mes y año gasto.
