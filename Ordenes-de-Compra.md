@@ -135,6 +135,8 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
          "prodName": "Coca Cola 1lt",
          "prodCode": "85452545htyd",
          "quantity": "10.0",
+         "for_assign": "10.0",
+         "for_billing": "10.0",
          "uniName": "Unidad",
          "price": "650.0",
          "total": "6500.0",
@@ -203,7 +205,9 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
 * **prodId,** identificador del producto del detalle de la orden de compra  (Integer).
 * **prodName,** nombre del producto del detalle de la orden de compra (String).
 * **prodCode,** SKU del producto del detalle de la orden de compra (String).
-* **quantity,** cantidad del producto del detalle de la orden de compra (String).
+* **quantity,** cantidad del producto del detalle de la orden de compra (Integer).
+* **for_assign,** cantidad de la oc por recepcionar en bodega(Integer).
+* **for_billing,** cantidad de la oc por facturar para pago(Integer).
 * **uniName,** texto en palabras de la unidad de medida del producto del detalle de la orden de compra (String).
 * **price,** precio del producto del detalle de la orden de compra (String).
 * **total,** monto resultante entre la cantidad por el precio del detalle de la orden de compra (String).
@@ -326,6 +330,8 @@ especificado por su identificador.
          "prodName": "Coca Cola 1lt",
          "prodCode": "85452545htyd",
          "quantity": "10.0",
+         "for_assign": "10.0",
+         "for_billing": "10.0",
          "uniName": "Unidad",
          "price": "650.0",
          "total": "6500.0",
@@ -346,6 +352,8 @@ especificado por su identificador.
          "prodName": "Coca Cola 1lt",
          "prodCode": "85452545htyd",
          "quantity": "10.0",
+         "for_assign": "10.0",
+         "for_billing": "10.0",
          "uniName": "Unidad",
          "price": "650.0",
          "total": "6500.0",
@@ -635,6 +643,8 @@ especificado por su identificador.
         "prodName": "Producto de Prueba",
         "prodCode": "85452545htyd",
         "quantity": "10.0",
+        "for_assign": "10.0",
+        "for_billing": "10.0",
         "uniName": "Unidad",
         "price": "990.0",
         "total": "9900.0",
@@ -800,6 +810,8 @@ especificado por su identificador.
         "prodName": "Producto de Prueba",
         "prodCode": "85452545htyd",
         "quantity": "1.0",
+        "for_assign": "10.0",
+        "for_billing": "10.0",
         "uniName": "Unidad",
         "price": "100000.0",
         "total": "100000.0",
@@ -869,6 +881,8 @@ Se debe enviar un Json con la siguiente estructura.
 			"productId": 1,
 			"price": 100,
 			"quantity": 15,
+                        "for_assign": "10.0",
+                        "for_billing": "10.0",
 			"accountId": 1,
 			"centerCostId": 3,
 			"unityId": 0,
@@ -881,6 +895,8 @@ Se debe enviar un Json con la siguiente estructura.
 			"productId": 5,
 			"price": 1000,
 			"quantity": 150,
+                        "for_assign": "10.0",
+                        "for_billing": "10.0",
 			"accountId": 2,
 			"centerCostId": 4,
 			"unityId": 0,
@@ -893,6 +909,8 @@ Se debe enviar un Json con la siguiente estructura.
 			"productId": 9,
 			"price": 500,
 			"quantity": 1,
+                        "for_assign": "1.0",
+                        "for_billing": "1.0",
 			"accountId": 3,
 			"centerCostId": 5,
 			"unityId": 0,
@@ -941,7 +959,9 @@ Se debe enviar un Json con la siguiente estructura.
 * **specification,** especificación del detalle de la orden de compra (String).
 * **productId,** identificador del producto del detalle de la orden de compra (Integer).
 * **price,** valor del precio del producto del detalle de la orden de compra (String).
-* **quantity,** valor de la cantidad del producto del detalle de la orden de compra (String).
+* **quantity,** valor de la cantidad del producto del detalle de la orden de compra (Integer).
+* **for_assign,** valor de la cantidad por recepcionar en bodega del producto del detalle de la orden de compra (Integer).
+* **for_billing,** valor de la cantidad por facturar del producto del detalle de la orden de compra (Integer).
 * **accountId,** identificador de la cuenta contable del detalle de la orden de compra (String).
 * **centerCostId,** identificador del centro de costo del detalle de la orden de compra (String).
 * **unityId,** identificador de la unidad de medida del detalle de la orden de compra (String).
