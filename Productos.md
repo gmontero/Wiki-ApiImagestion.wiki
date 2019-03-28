@@ -34,12 +34,14 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
 ####Parametros
 
 * internalCode, Permite filtrar por el codigo interno del producto.
+* nameProd, Permite filtrar por el nombre del producto.
 * limit, (opcional)Permite limitar la consulta a un numero determinado de resultados.
 * offset, (opcional)Permite indicar desde donde comienza el límite de resultados.
 
 ####Ejemplos
 
 * GET /v1/products.json?internalCode=123
+* GET /v1/products.json?nameProd=coca
 * GET /v1/products.json?limit=50&offset=50
 * GET /v1/product/1.json
 
