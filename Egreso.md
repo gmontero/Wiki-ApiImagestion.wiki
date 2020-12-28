@@ -689,3 +689,81 @@ especificado por su identificador.
     }
 }
 ```
+
+# POST  un Consumo
+
+```json
+POST /v1/egress.json
+```
+
+Se debe enviar un Json con la siguiente estructura.
+
+```json
+{
+        "departureDate":"1476403200",
+	"idEmployee": "48",
+	"idCellar": "1",
+	"idUserDeparture": "48",
+	"noteDeparture": "GENERAL",
+	"userReceptDeparture": "Juan Perez Villanueva",
+	"detDeparture": [{
+			"quantityConsumption": 6,
+			"productId": 20,
+			"unitId": 59,
+			"ccostId": 4,
+			"ctaId": 2,
+			"concId": 1,
+			"pyId": 1,
+			"prize": 99,
+			"noteConsumption": "prueba uno"
+		},
+		{
+			"quantityConsumption": 3,
+			"productId": 21,
+			"unitId": 21,
+			"ccostId": 4,
+			"ctaId": 2,
+			"concId": 1,
+			"pyId": 1,
+			"prize": 39,
+			"noteConsumption": "prueba DOS"
+		}
+		
+	]
+}
+```
+
+* **departureDate,** fecha del consumo, se envía en formato GMT (Integer).         
+* **idEmployee,** identificador del empleado (Integer).
+* **idCellar,** identificador de la bodega (Integer).
+* **idUserDeparture,** identificador del usuario consumo (Integer).
+* **noteDeparture,** nota general del consumo (String).
+* **userReceptDeparture,** nombre del usuario que recibe los materiales a consumir (String).  
+* **quantityConsumption,** cantidad a consumir (double).
+* **productId,** identificador del producto (Integer).
+* **unitId,** identificador de la unidad de medida (Integer).
+* **ccostId,** identificador del centro de costo (Integer).
+* **ctaId,** identificador de la cuenta contable(Integer).
+* **concId,** identificador del concepto de imputación (Integer).
+* **pyId,** identificador del proyecto (Integer).
+* **prize,** precio del consumo (double).
+* **noteConsumption,** nota detalle de producto del consumo (String).
+
+
+####Respuesta
+
+```json
+{
+  "code": 200,
+  "data": {
+    "href": "https://api.imagestion.cl/v1/egress/37.json",
+    "id": 54,
+    "datePartDeparture": 1476403200,
+    "userEmission": "Soporte Imx",
+    "noteEgress": "GENERAL",
+    "wineryDescription": "Bodega Central",
+    "reqDetail": {
+         "href": "https://api.imagestion.cl/v1/egress/54/req_detail.json"
+    }
+}
+```
