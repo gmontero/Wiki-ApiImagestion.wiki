@@ -188,7 +188,7 @@ Se debe enviar un Json con la siguiente estructura.
 
 # PUT de un Proveedor
 
-```json PUT  /v1/provider.json ```
+```json PUT  /v1/provider/Id.json ```
 
 Modifica Proveedor
 
