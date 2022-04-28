@@ -204,3 +204,67 @@ GET /v1/costcenter/1.json
   }
 }
 ```
+
+# POST un Centro Costo
+
+```json POST /v1/costcenter.json ```
+
+Se debe enviar un Json con la siguiente estructura.
+
+```json
+{	
+	"centerDescription" : "Rollizo",
+	"centerDetalle" : "centro cultivo reloncavi",
+	"centerArea" : 1,
+	"centerStatus" : "Activo",
+	"centerAccountingCode" : "12121211"
+}
+
+```
+
+* **centerDescription,** nombre o descripción del Centro de Costo(String).
+* **centerDetalle,** nombre del detalle del Centro de Costo (String).
+* **centerArea,** Identificador del Área General asociado al Centro de Costo(Integer).
+* **centerStatus,** estado del Centro de Costo (String).
+* **centerAccountingCode,** código contable del Centro de Costo (String).
+
+####Respuesta
+
+```json
+{
+ "200":"Centro de Costo Registrado Exitosamente"
+}
+```
+
+# PUT de un Centro de Costo
+
+```json PUT  /v1/costcenter/id.json ```
+
+Modifica Centro de Costo
+
+Se debe enviar un Json con la siguiente estructura.
+
+```json
+{
+  "centerId" : "48",
+  "centerDescription" : "Rollizo",
+  "centerDetalle" : "centro cultivo reloncavi",
+  "centerArea" : 1,
+  "centerStatus" : "Activo",
+  "centerAccountingCode" : "12121211"
+}
+```
+* **centerId,** identificador del Centro de Costo(Integer).
+* **centerDescription,** nombre o descripción del Centro de Costo(String).
+* **centerDetalle,** nombre del detalle del Centro de Costo (String).
+* **centerArea,** Identificador del Área General asociado al Centro de Costo(Integer).
+* **centerStatus,** estado del Centro de Costo (String).
+* **centerAccountingCode,** código contable del Centro de Costo (String).
+
+####Respuesta
+
+```json
+{
+ "200":"Centro de Costo Modificado Exitosamente"
+}
+```
