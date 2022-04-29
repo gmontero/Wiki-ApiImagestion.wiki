@@ -166,8 +166,8 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
 }
 ```
 
-* **href,** url del requerimiento (String).
-* **count,** cantidad de detalles del servicio (Integer).
+* **href,** url del Centro de Costo (String).
+* **count,** cantidad de detalles de los centros de costo listados  (Integer).
 * **limit,** límite de servicios desplegados en JSON (Integer).
 * **offset,** permite paginar los items de una respuesta JSON, por defecto el offset es 0.
 * **href,** url del centro de costo (String).
