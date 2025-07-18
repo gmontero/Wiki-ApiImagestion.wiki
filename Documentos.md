@@ -546,7 +546,7 @@ Se debe enviar un Json con la siguiente estructura.
 
 ```json
 {
-        "nDocument": "9991",
+        "nDocument": "22221",
         "dateCreate": 1513209600,
         "dateReception": 1513209600,
         "providerRut": "1-9",
@@ -588,20 +588,19 @@ Se debe enviar un Json con la siguiente estructura.
             "uniName": "Unidad",
             "quantity": "20.0",
             "price": "250.0",
-            "orderDetailId": 54,
+            "idDetOrder": 54,
             "subtotalNet": "5000.0",
             "specialTax": "0.0",
-            "pyName": "Sin Proyecto",
-            "ctaName": "Insumos",
-            "concName": "Sin Concepto",
-            "ccostName": "7956 LICEO HOLANDA",
+            "proyectId": 1,
+            "accountId": 1,
+            "conceptId": 1,
+            "centerCostId": 1,
             "typeProd": "Producto",
             "money": "Peso",
             "typePay": 1,
             "recoverableTax": 0,
             "unitDiscount": "0.0",
-            "detailOc": 54,
-            "idOc": 8
+            "glossesDetail": ""
           }
         ]
       
@@ -655,17 +654,16 @@ Se debe enviar un Json con la siguiente estructura.
 * **orderDetailId,** identificador del detalle de la orden de compra (Integer).
 * **subtotalNet,** monto del subtotal neto del documento (Integer).
 * **specialTax,** monto del impuesto especial del documento (Integer).
-* **pyName,** nombre del proyecto del documento (String).
-* **ctaName,** nombre de la cuenta del documento (String).
-* **concName,** nombre del concepto imputación del documento (String).
-* **ccostName,** nombre del centro de costo del documento (String).
+* **proyectId,** identificador del proyecto del documento (Integer).
+* **accountId,** identificador de la cuenta del documento (Integer).
+* **conceptId,** identificador del concepto imputación del documento (Integer).
+* **centerCostId,** identificador del centro de costo del documento (Integer).
 * **typeProd,** tipo producto del documento (String).
 * **money,** moneda (String).
 * **typePay,** tipo cambio (Integer).
 * **recoverableTax,** marca si impuesto especial recupeable (Integer).
 * **unitDiscount,** monto del descuento unitario (Integer).
-* **detailOc,** identificador del detalle de la orden de compra (Integer).
-* **idOc,** identificador de la orden de compra (Integer).
+* **glossesDetail,** texto de la glosa detalle (String).
 
 
 ####Respuesta
