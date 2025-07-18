@@ -579,6 +579,7 @@ Se debe enviar un Json con la siguiente estructura.
         "nameTypePay": "Contado",
         "dateCreation": 1513209600,
         "nameUserCreation": "Marcelo Soto",
+        "typeDoc": 1,
         "docDetail": [
           {
             "href": "http://api.imagestion.cl/v1/order/17/doc_detail.json",
@@ -643,6 +644,7 @@ Se debe enviar un Json con la siguiente estructura.
 * **nameTypePay,** nombre de la forma de pago del documento (String).
 * **dateCreation,** fecha en que se creó el documento, se envía en formato GMT (Integer).
 * **nameUserCreation,** nombre del usuario que creó el documento (String).
+* **typeDoc,** identificador del tipo documenot(Integer).
 * **docDetail,** nodo que contiene el detalle del documento.
 * **href,** url del detalle del documento(String). 
 * **id,** identificador único del documento (Integer).
