@@ -546,7 +546,7 @@ Se debe enviar un Json con la siguiente estructura.
 
 ```json
 {
-        "nDocument": "123",
+        "nDocument": "9991",
         "dateCreate": 1513209600,
         "dateReception": 1513209600,
         "providerRut": "1-9",
@@ -581,10 +581,7 @@ Se debe enviar un Json con la siguiente estructura.
         "nameUserCreation": "Marcelo Soto",
         "typeDoc": 1,
         "docDetail": [
-          {
-            "href": "http://api.imagestion.cl/v1/order/17/doc_detail.json",
-            "id": 24,
-            "documentId": 17,
+          {            
             "prodId": 18,
             "prodName": "CAJA CHUQUI PLASTICA BLANCA",
             "prodCode": "123",
