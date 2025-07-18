@@ -122,7 +122,7 @@ Al realizar una petición HTTPS, el servicio retornara un JSON con la siguiente 
     "count": 3,
     "limit": 50,
     "offset": 0,
-    "orders": [
+    "documents": [
       {
         "href": "http://api.imagestion.cl/v1/document/17.json",
         "id": 17,
@@ -533,6 +533,186 @@ especificado por su identificador.
         ]
       }
     ]
+  }
+}
+```
+# POST  un Documento
+
+```json
+POST /v1/document.json
+```
+
+Se debe enviar un Json con la siguiente estructura.
+
+```json
+{
+        "nDocument": "123",
+        "dateCreate": 1513209600,
+        "dateReception": 1513209600,
+        "providerRut": "1-9",
+        "providerName": "SODIMAC",
+        "valueDiscount": "0.0",
+        "specialTax": "0.0",
+        "typeTax": 1,
+        "saleCondition": "30 Días",
+        "expirationDate": 1515801600,
+        "typeDoc": 0,
+        "valueTax": 950,
+        "valueNet": 5000,
+        "valueTotal": 5950,
+        "valueExempt": 0,
+        "recoverableTax": 0,
+        "Retention": 0,
+        "transferStatus": "0",
+        "stateCentralization": 1,
+        "pathDocument": "0",
+        "accountingMonth": 12,
+        "accountingYear": 2017,
+        "documentStatus": 0,
+        "approvalDate": "2017-12-14",
+        "idApprovalUser": "10",
+        "approvalName": "Marcelo Soto",
+        "documentNote": "",
+        "documentNoteRejection": "",
+        "datePay": 1513900800,
+        "payNote": "",
+        "nameTypePay": "Contado",
+        "dateCreation": 1513209600,
+        "nameUserCreation": "Marcelo Soto",
+        "docDetail": [
+          {
+            "href": "http://api.imagestion.cl/v1/order/17/doc_detail.json",
+            "id": 24,
+            "documentId": 17,
+            "prodId": 18,
+            "prodName": "CAJA CHUQUI PLASTICA BLANCA",
+            "prodCode": "123",
+            "uniName": "Unidad",
+            "quantity": "20.0",
+            "price": "250.0",
+            "orderDetailId": 54,
+            "subtotalNet": "5000.0",
+            "specialTax": "0.0",
+            "pyName": "Sin Proyecto",
+            "ctaName": "Insumos",
+            "concName": "Sin Concepto",
+            "ccostName": "7956 LICEO HOLANDA",
+            "typeProd": "Producto",
+            "money": "Peso",
+            "typePay": 1,
+            "recoverableTax": 0,
+            "unitDiscount": "0.0",
+            "detailOc": 54,
+            "idOc": 8
+          }
+        ]
+      
+}
+```
+
+* **nDocument,** número del documento (Integer).
+* **dateCreate,**  fecha del documento, se envía en formato GMT (Integer).
+* **dateReception,** fecha de recepción documento, se envía en formato GMT (Integer).
+* **providerRut,** rut del proveedor del documento (String).
+* **providerName,** nombre del proveedor del documento (String).
+* **valueDiscount,** valor del descuento del documento (Integer).
+* **specialTax,** valor del impuesto especial del documento (Integer).
+* **typeTax,** tipo de impuesto del documento (String).
+* **saleCondition,** condición de venta del documento (String).
+* **expirationDate,** fecha expiración del documento, se envía en formato GMT (Integer).
+* **typeDoc,** tipo de documento (String).
+* **valueTax,** valor de impuesto del documento (Integer).
+* **valueNet,** valor del neto del documento (Integer).
+* **valueTotal,** valor total del documento (Integer).
+* **valueExempt,** monto exento del documento (Integer).
+* **recoverableTax,** impuesto especial es recuperable (Integer).
+* **Retention,** valor retención del documento (Integer).
+* **transferStatus,** marca del documento transferido (Integer).
+* **stateCentralization,** documento centralizado al sistema contable(Integer).
+* **pathDocument,** ruta del documento sistema contable(String).
+* **accountingMonth,** mes contable (Integer).
+* **accountingYear,** año contable (Integer).
+* **documentStatus,** estado del documento (Integer).
+* **approvalDate,** fecha aprobación del documento, se envía en formato GMT (Integer).
+* **idApprovalUser,** identificador del usuario que aprueba el documento (Integer).
+* **approvalName,** nombre del usuario que aprueba el documento (String).
+* **documentNote,** nota al pie del documento (String).
+* **documentNoteRejection,** nota rechazo del documento (String).
+* **datePay,** fecha pago del documento, se envía en formato GMT (Integer).
+* **payNote,** nota del pago del documento (String).
+* **nameTypePay,** nombre de la forma de pago del documento (String).
+* **dateCreation,** fecha en que se creó el documento, se envía en formato GMT (Integer).
+* **nameUserCreation,** nombre del usuario que creó el documento (String).
+* **docDetail,** nodo que contiene el detalle del documento.
+* **href,** url del detalle del documento(String). 
+* **id,** identificador único del documento (Integer).
+* **documentId,** identificador único del detalle del documento (Integer).
+* **prodId,** identificador único del producto (Integer).
+* **prodName,** nombre del producto (String).
+* **prodCode,** codigo interno del producto (String).
+* **uniName,** nombre de la unidad de medida del producto (String).
+* **quantity,** cantidad del producto (Integer).
+* **price,** precio del producto (Integer).
+* **orderDetailId,** identificador del detalle de la orden de compra (Integer).
+* **subtotalNet,** monto del subtotal neto del documento (Integer).
+* **specialTax,** monto del impuesto especial del documento (Integer).
+* **pyName,** nombre del proyecto del documento (String).
+* **ctaName,** nombre de la cuenta del documento (String).
+* **concName,** nombre del concepto imputación del documento (String).
+* **ccostName,** nombre del centro de costo del documento (String).
+* **typeProd,** tipo producto del documento (String).
+* **money,** moneda (String).
+* **typePay,** tipo cambio (Integer).
+* **recoverableTax,** marca si impuesto especial recupeable (Integer).
+* **unitDiscount,** monto del descuento unitario (Integer).
+* **detailOc,** identificador del detalle de la orden de compra (Integer).
+* **idOc,** identificador de la orden de compra (Integer).
+
+
+####Respuesta
+
+```json
+{
+  "code": 200,
+  "data": {
+    "href": "https://api.imagestion.cl/v1/document/17.json",
+    "id": 17,
+    "nDocument": "123",
+    "dateCreate": 1513209600,
+    "dateReception": 1513209600,
+    "providerRut": "1-9",
+    "providerName": "SODIMAC",
+    "valueDiscount": "0.0",
+    "specialTax": "0.0",
+    "typeTax": "IVA",
+    "saleCondition": "30 Días",
+    "expirationDate": 1515801600,
+    "typeDoc": "Factura Electrónica",
+    "valueTax": 950,
+    "valueNet": 5000,
+    "valueTotal": 5950,
+    "valueExempt": 0,
+    "recoverableTax": 0,
+    "Retention": 0,
+    "transferStatus": "0",
+    "stateCentralization": 1,
+    "pathDocument": "0",
+    "accountingMonth": 12,
+    "accountingYear": 2017,
+    "documentStatus": 0,
+    "approvalDate": "2017-12-14",
+    "idApprovalUser": "10",
+    "approvalName": "Marcelo Soto",
+    "documentNote": "",
+    "documentNoteRejection": "",
+    "datePay": 1513900800,
+    "payNote": "",
+    "nameTypePay": "Contado",
+    "dateCreation": 1513209600,
+    "nameUserCreation": "Marcelo Soto",
+    "docDetail": {
+      "href": "https://api.imagestion.cl/v1/document/17/doc_detail.json"
+    }
   }
 }
 ```
