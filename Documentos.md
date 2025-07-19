@@ -674,7 +674,7 @@ Se debe enviar un Json con la siguiente estructura.
   "data": {
     "href": "https://api.imagestion.cl/v1/document/17.json",
     "id": 17,
-    "nDocument": "9991",
+    "nDocument": "22221",
     "dateCreate": 1513209600,
     "dateReception": 1513209600,
     "providerRut": "1-9",
