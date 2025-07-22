@@ -556,7 +556,6 @@ Se debe enviar un Json con la siguiente estructura.
         "typeTax": 1,
         "saleCondition": "30 Días",
         "expirationDate": 1515801600,
-        "typeDoc": 0,
         "valueTax": 950,
         "valueNet": 5000,
         "valueTotal": 5950,
